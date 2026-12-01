@@ -9,16 +9,20 @@ A bilingual React and TypeScript portfolio for open-source learning projects. Pu
 - GitHub Pages build and deployment workflow
 
 ## Setup
-Copy the provided `assets/ua-logo.png` and `assets/ua-banner.png` into `public/assets/`. The project archive includes these assets. Node 22.12+ or 24 is recommended.
+Brand assets are included in `public/assets/`. Node 22.12+ or 24 is recommended.
 
 ```sh
-npm install
+npm ci
 npm test
 npm run build
 npm run dev
 ```
 
-The workflow uses `npm ci` if a lockfile is committed. On Termux, native npm dependencies may not be available; GitHub Actions performs the Linux build independently. Enable GitHub Pages with GitHub Actions as the source.
+Pull requests install the locked dependencies with `npm ci`, run catalog tests, type-check and build. Merges to `main` deploy the same build to Pages. On Termux, native npm dependencies may not be available; GitHub Actions performs the Linux build independently. Enable GitHub Pages with GitHub Actions as the source.
 
 ## Scope
 This is a static public website, not a server-side application. No private repositories, tokens, personal contact details, or analytics are included. GitHub API rate limits apply. Statistics cover the visible original, non-archived projects only and stars on them. The site includes AI-assisted code and is intended for learning and technical review.
+
+## Share a filtered catalog
+
+Search, language and sort selections appear in the address bar. Copy the URL to share the current view. **Reset filters** restores the complete catalog. If GitHub is unavailable, six bundled project descriptions remain searchable and live metrics stay hidden.
